@@ -6,7 +6,7 @@
     },
     {
       "url": "http://124.71.19.220/c/1",
-      "name": "124.71.19.220"
+      "name": "影视·单仓｜124.71.19.220单仓(备用)（lhw828 收录）"
     },
     {
       "url": "http://124.71.19.220/c/vip",
@@ -15,6 +15,10 @@
     {
       "url": "http://150.158.52.248",
       "name": "150.158.52.248"
+    },
+    {
+      "url": "http://150.158.52.248/tgyg/bbm.json",
+      "name": "影视·单仓｜幸福年年（lhw828 收录）"
     },
     {
       "url": "http://176868.cloud/4fb8f96c8b3cc31bd0dc0ae23512a75c/bfbfc9a8ae67c6d0617ec5d120c6d2cc/4a310d51536fea1afd0fb5eb377eb630/playlist.m3u",
@@ -34,19 +38,31 @@
     },
     {
       "url": "http://ai.xn--4kq62z5rby2qupq9ub.top",
-      "name": "ai.xn--4kq62z5rby2qupq9ub.top"
+      "name": "王二小放牛娃"
     },
     {
       "url": "http://azai1314.top",
       "name": "azai1314.top"
     },
     {
+      "url": "http://etaishun.com/m3u8/dm84.json",
+      "name": "动漫巴士（2.10） [在线]"
+    },
+    {
+      "url": "http://etaishun.com/m3u8/hzm.json",
+      "name": "盒子迷（快） [在线]"
+    },
+    {
       "url": "http://fish.y456y.com",
-      "name": "fish.y456y.com"
+      "name": "影视·单仓｜摸鱼儿（104 站）"
     },
     {
       "url": "http://fty.333232.xyz",
       "name": "fty.333232.xyz"
+    },
+    {
+      "url": "http://fty.333232.xyz/tv",
+      "name": "饭太硬备5"
     },
     {
       "url": "http://fty.888484.xyz",
@@ -54,11 +70,19 @@
     },
     {
       "url": "http://fty.888484.xyz/tv",
-      "name": "fty.888484.xyz"
+      "name": "饭太硬备4"
     },
     {
       "url": "http://gh-proxy.org",
       "name": "gh-proxy.org"
+    },
+    {
+      "url": "http://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "name": "南风线路（2.10） [在线]"
+    },
+    {
+      "url": "http://hello.肥猫.net",
+      "name": "肥猫备用1"
     },
     {
       "url": "http://lg.cmvip.cn",
@@ -85,24 +109,48 @@
       "name": "m.ykimg.com"
     },
     {
-      "url": "http://new.xn--4kq62z5rby2qupq9ub.top",
-      "name": "new.xn--4kq62z5rby2qupq9ub.top"
+      "url": "http://new.999888123.xyz",
+      "name": "王二小放牛娃新"
+    },
+    {
+      "url": "http://new.999888987.xyz",
+      "name": "王二小放牛娃新"
+    },
+    {
+      "url": "http://new.王二小放牛娃.top",
+      "name": "王二小放牛娃新"
     },
     {
       "url": "http://nm.4688888.xyz",
       "name": "nm.4688888.xyz"
     },
     {
+      "url": "http://raw.liucn.cc/box/dc.txt",
+      "name": "影视·单仓｜自用仓库（lhw828 收录）"
+    },
+    {
+      "url": "http://szyyds.cn/tv/x.json",
+      "name": "小马线路（2.14） [在线]"
+    },
+    {
+      "url": "http://tv.999888123.xyz",
+      "name": "牛二(2数字xyz)"
+    },
+    {
       "url": "http://tv.999888987.xyz",
-      "name": "tv.999888987.xyz"
+      "name": "牛二(1数字xyz)"
+    },
+    {
+      "url": "http://tv.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8C",
+      "name": "影视·单仓｜讴歌线路（lhw828 收录）"
     },
     {
       "url": "http://tv.xn--yhqu5zs87a.top",
       "name": "tv.xn--yhqu5zs87a.top"
     },
     {
-      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
-      "name": "tvbox.xn--4kq62z5rby2qupq9ub.top"
+      "url": "http://tvbox.王二小放牛娃.top",
+      "name": "牛二(中文top)"
     },
     {
       "url": "http://www.cttv.vip/ys/json/ctys.json",
@@ -113,15 +161,7 @@
       "name": "www.xn--nsr30b.cc"
     },
     {
-      "url": "http://www.xn--nsr30bl8nb2kyt7a8vs.top",
-      "name": "www.xn--nsr30bl8nb2kyt7a8vs.top"
-    },
-    {
       "url": "http://www.xn--sss604efuw.art",
-      "name": "www.xn--sss604efuw.art"
-    },
-    {
-      "url": "http://www.xn--sss604efuw.art/tv",
       "name": "www.xn--sss604efuw.art"
     },
     {
@@ -129,24 +169,36 @@
       "name": "www.xn--sss604efuw.cc"
     },
     {
-      "url": "http://www.xn--sss604efuw.cc/tv",
-      "name": "www.xn--sss604efuw.cc"
-    },
-    {
       "url": "http://www.xn--sss604efuw.net",
       "name": "www.xn--sss604efuw.net"
     },
     {
-      "url": "http://www.xn--sss604efuw.net/tv",
-      "name": "www.xn--sss604efuw.net"
+      "url": "http://www.y456y.com",
+      "name": "主"
     },
     {
-      "url": "http://www.y456y.com",
-      "name": "www.y456y.com"
+      "url": "http://www.英格里希嗷呜.top",
+      "name": "www.xn--nsr30bl8nb2kyt7a8vs.top"
     },
     {
       "url": "http://www.英格里希嗷呜.top/tv",
       "name": "🐿️嗷呜🐿️"
+    },
+    {
+      "url": "http://www.饭太硬.art/tv",
+      "name": "饭太硬备2"
+    },
+    {
+      "url": "http://www.饭太硬.cc/tv",
+      "name": "饭太硬主"
+    },
+    {
+      "url": "http://www.饭太硬.net/tv",
+      "name": "饭太硬备1"
+    },
+    {
+      "url": "http://www3.fish2018.ip-ddns.com/p/jsm.json",
+      "name": "PG备"
     },
     {
       "url": "http://xhztv.top",
@@ -157,8 +209,16 @@
       "name": "4k.json"
     },
     {
+      "url": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/api.json",
+      "name": "动漫频道（2.10） [在线]"
+    },
+    {
+      "url": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/api.json",
+      "name": "神仙线路（2.10） [在线]"
+    },
+    {
       "url": "http://xhztv.top/xhz",
-      "name": "xhztv.top"
+      "name": "影视·单仓｜小盒子（54 站）"
     },
     {
       "url": "http://xiang.hyperphp.com",
@@ -169,18 +229,6 @@
       "name": "xn--5mqx81b535a.com"
     },
     {
-      "url": "http://xn--6orr3pi6g9uu.top",
-      "name": "xn--6orr3pi6g9uu.top"
-    },
-    {
-      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.cc",
-      "name": "xn--ihqu10cn4c.xn--v4q818bf34b.cc"
-    },
-    {
-      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
-      "name": "xn--ihqu10cn4c.xn--v4q818bf34b.top"
-    },
-    {
       "url": "http://xn--oev29b.top",
       "name": "xn--oev29b.top"
     },
@@ -189,12 +237,28 @@
       "name": "xn--oev29b.top"
     },
     {
-      "url": "http://xn--z7x900a.net",
-      "name": "xn--z7x900a.net"
-    },
-    {
       "url": "http://ztha.top",
       "name": "ztha.top"
+    },
+    {
+      "url": "http://宝盒接口.top",
+      "name": "影视·单仓｜宝盒（77 站，Gitee 仓维护）"
+    },
+    {
+      "url": "http://我不是.小不点.com",
+      "name": "xn--ihqu10cn4c.xn--ihq545aq7p.com"
+    },
+    {
+      "url": "http://我不是.摸鱼儿.cc",
+      "name": "xn--ihqu10cn4c.xn--v4q818bf34b.cc"
+    },
+    {
+      "url": "http://我不是.摸鱼儿.top",
+      "name": "摸鱼儿主"
+    },
+    {
+      "url": "http://肥猫.net/",
+      "name": "肥猫主"
     },
     {
       "url": "http://肥猫.net/tv",
@@ -223,6 +287,14 @@
     {
       "url": "https://0.wudaozhe.net",
       "name": "0.wudaozhe.net"
+    },
+    {
+      "url": "https://0.wudaozhe.net/5/tv%E5%B0%91%E5%84%BF.json",
+      "name": "影视·单仓｜X4菠菜园少儿（lhw828 收录）"
+    },
+    {
+      "url": "https://0.wudaozhe.net/5/x4.json",
+      "name": "影视·单仓｜X4菠菜园（lhw828 收录）"
     },
     {
       "url": "https://0.wudaozhe.net/5/x4all.json",
@@ -258,7 +330,7 @@
     },
     {
       "url": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "qk4k.json"
+      "name": "影视·单仓｜夏夏影视（lhw828 收录）"
     },
     {
       "url": "https://115.com/scan/dg-…",
@@ -266,7 +338,7 @@
     },
     {
       "url": "https://13413.kstore.space/tv/changqing.json",
-      "name": "changqing.json"
+      "name": "影视·单仓｜科技长青（lhw828 收录）"
     },
     {
       "url": "https://15889.kstore.space/yi.json",
@@ -293,20 +365,24 @@
       "name": "445569.pages.dev"
     },
     {
+      "url": "https://5.180189.com/api.php?act=config",
+      "name": "影视·单仓｜180189单仓(备用)（lhw828 收录）"
+    },
+    {
       "url": "https://6800.kstore.vip",
       "name": "6800.kstore.vip"
     },
     {
       "url": "https://6800.kstore.vip/fish.json",
-      "name": "fish.json"
+      "name": "摸鱼儿备"
     },
     {
       "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
       "name": "tv.json"
     },
     {
-      "url": "https://700sjro44343.vicp.fun/eggp/0415/tv.php",
-      "name": "tv.php"
+      "url": "https://7337.kstore.vip/xw/%E6%B5%8B%E8%AF%95%E5%8B%BF%E4%BC%A0",
+      "name": "影视·单仓｜星微Vip（lhw828 收录）"
     },
     {
       "url": "https://8815.kstore.vip/tvbox/wmz",
@@ -314,7 +390,7 @@
     },
     {
       "url": "https://9280.kstore.space/aiwex.json",
-      "name": "aiwex.json"
+      "name": "王二小放牛娃"
     },
     {
       "url": "https://9280.kstore.space/cat/index.js.md5",
@@ -323,6 +399,10 @@
     {
       "url": "https://9280.kstore.space/newwex.json",
       "name": "newwex.json"
+    },
+    {
+      "url": "https://9280.kstore.space/wex.json",
+      "name": "影视·单仓｜牛二线路（lhw828 收录）"
     },
     {
       "url": "https://9280.kstore.vip/aiwex.json",
@@ -334,19 +414,23 @@
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
-      "name": "newwex.json"
+      "name": "王二小放牛娃防屏蔽新"
     },
     {
       "url": "https://9280.kstore.vip/wex.json",
-      "name": "wex.json"
+      "name": "牛二(凯速)"
     },
     {
       "url": "https://9763.kstore.vip/aowu.json",
-      "name": "aowu.json"
+      "name": "影视·单仓｜嗷呜2线（lhw828 收录）"
     },
     {
       "url": "https://9to5mac.com/2026/02/09/carplay-video-ios-26/",
       "name": "9to5mac.com"
+    },
+    {
+      "url": "https://aly2.tuchuangyun.top/autoupload/3wmba/other/tv/tigers/xhb201108.json",
+      "name": "影视·单仓｜小虎斑261108（88 站，御TV 对照收录）"
     },
     {
       "url": "https://amll.dev",
@@ -359,6 +443,10 @@
     {
       "url": "https://api.bilibili.com/pgc/web/timeline?types=4&before=N&after=N",
       "name": "api.bilibili.com"
+    },
+    {
+      "url": "https://api.hgyx.vip/hgyx.json",
+      "name": "🍒嗨哥.VIP"
     },
     {
       "url": "https://api.niuniuzy.me/api.php/provide/vod",
@@ -417,6 +505,86 @@
       "name": "cdn.jsdelivr.net"
     },
     {
+      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/aizheteng_v2.json",
+      "name": "直播·多仓｜MyTV（直播+影视，每日自动更新）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/dxawi/0@main/0.json",
+      "name": "影视·单仓｜ray（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json",
+      "name": "影视·单仓｜高天流云 No.1（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0825.json",
+      "name": "影视·单仓｜高天流云 PG（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0826.json",
+      "name": "影视·单仓｜高天流云 FTY（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
+      "name": "影视·单仓｜FongMI线路（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/XYQ.json",
+      "name": "影视·单仓｜高天流云 XYQ（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
+      "name": "影视·单仓｜高天流云（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/guot55/yg@main/max.json",
+      "name": "影视·单仓｜月光📚在线（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/guot55/yg@main/pg/bh.json",
+      "name": "影视·单仓｜宝盒备用（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/hanhan8127/TVBox@main/hanXC.json",
+      "name": "影视·单仓｜胜寒线路（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/lege0001/TVbox@refs/heads/main/TV/dj.json",
+      "name": "影视·单仓｜乐哥短剧（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
+      "name": "影视·单仓｜老刘备线路（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/maoystv/6@main/001.json",
+      "name": "影视·单仓｜分享者（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@refs/heads/master/xiaosa/api.json",
+      "name": "影视·单仓｜潇洒（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/xiaolong69/tv@main/1.json",
+      "name": "影视·单仓｜自用版本备用（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/XYQTVBox.json",
+      "name": "影视·单仓｜香雅晴线（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/yangxiaoge/tvbox_cust@master/tvbox/PyramidStore/plugin/app/example.json",
+      "name": "影视·单仓｜我的py(可下载本地使用)（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/yangxiaoge/tvbox_cust@master/tvbox/alist/cust_littleyang.json",
+      "name": "影视·单仓｜我的云盘-自用（lhw828 收录）"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/yw88075/tvbox@main/yw.json",
+      "name": "影视·单仓｜心魔在线（lhw828 收录）"
+    },
+    {
       "url": "https://cdn.jsdmirror.com",
       "name": "cdn.jsdmirror.com"
     },
@@ -441,12 +609,24 @@
       "name": "chatgpt.com"
     },
     {
+      "url": "https://chigua.eu.org",
+      "name": "🪀东篱幽浮.ORG"
+    },
+    {
       "url": "https://claude.com/claude-code",
       "name": "claude.com"
     },
     {
       "url": "https://cnb.cool",
       "name": "cnb.cool"
+    },
+    {
+      "url": "https://cnb.cool/ayrjk/tvbox/-/git/raw/main/api.json",
+      "name": "影视·单仓｜安亿（541 站大仓，更新 12-04，御TV 对照收录）"
+    },
+    {
+      "url": "https://cnb.cool/xiaomi666888/devcontainer/-/git/raw/main/gege.json",
+      "name": "小米主"
     },
     {
       "url": "https://community.firecore.com/t/does-complete-uhd-blu-ray-isos-playback-work/16951",
@@ -459,6 +639,14 @@
     {
       "url": "https://d.kstore.dev",
       "name": "d.kstore.dev"
+    },
+    {
+      "url": "https://d.kstore.dev/download/12020/t4.json",
+      "name": "影视·单仓｜老猫迷（121 站，御TV 对照收录）"
+    },
+    {
+      "url": "https://d.kstore.dev/download/4684/hgrc.json",
+      "name": "影视·单仓｜刺刺音乐（lhw828 收录）"
     },
     {
       "url": "https://danmu.xiaokui.kz.ci/14whA93d1AoNMMiW",
@@ -495,6 +683,10 @@
     {
       "url": "https://download.getmegaportal.com/yingxia/test/ios17/Yingxia-1.7.3-ios17-test-b39208e.ipa",
       "name": "Yingxia-1.7.3-ios17-test-b39208e.ipa"
+    },
+    {
+      "url": "https://dxawi.github.io/0/0.json",
+      "name": "影视·单仓｜dxawi（lhw828 收录）"
     },
     {
       "url": "https://eastscreen.tv",
@@ -557,6 +749,10 @@
       "name": "tvbox.json"
     },
     {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.js.md5",
+      "name": "index.js.md5"
+    },
+    {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/FXQ0412/tvbox-4k/main/4k.json",
       "name": "4k.json"
     },
@@ -585,8 +781,20 @@
       "name": "0827.json"
     },
     {
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg",
+      "name": "🐹藏库悠真.GIT"
+    },
+    {
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/cluntop/tvbox/main/box.json",
+      "name": "🌧雨呢.GIT"
+    },
+    {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "name": "js.json"
+    },
+    {
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/main/json/demo.json",
+      "name": "🍚小小米.GIT"
     },
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
@@ -597,12 +805,24 @@
       "name": "yw.json"
     },
     {
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
+      "name": "⚙️宗傑希圭.GIT"
+    },
+    {
       "url": "https://gh-proxy.org",
       "name": "gh-proxy.org"
     },
     {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js.md5",
+      "name": "index.js.md5"
+    },
+    {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/AudiHub/WanXiang-Release/main/IPTV.m3u",
       "name": "IPTV.m3u"
+    },
+    {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5",
+      "name": "index.js.md5"
     },
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg",
@@ -629,8 +849,24 @@
       "name": "xiaoma.json"
     },
     {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5",
+      "name": "index.js.md5"
+    },
+    {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/d1y/kitty/gh-pages/lives.json",
+      "name": "lives.json"
+    },
+    {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/d1y/kitty/gh-pages/vod.json",
+      "name": "vod.json"
+    },
+    {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/d1y/kitty/gh-pages/x.json",
+      "name": "x.json"
+    },
+    {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
-      "name": "demo.json"
+      "name": "小米主"
     },
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hajimi688/hhhhhjjdd/refs/heads/main/hjmdj.json",
@@ -641,16 +877,16 @@
       "name": "mafly.m3u"
     },
     {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5",
+      "name": "index.js.md5"
+    },
+    {
       "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
       "name": "demo.json"
     },
     {
       "url": "https://gh.dpik.top/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
       "name": "demo.json"
-    },
-    {
-      "url": "https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
-      "name": "jsm.json"
     },
     {
       "url": "https://gist.githubusercontent.com",
@@ -897,6 +1133,18 @@
       "name": "gitlab.com"
     },
     {
+      "url": "https://gitlab.com/jixiejishu/HKL/-/raw/main/ok海豚常规.json",
+      "name": "影视·单仓｜OK海豚常规（225 站）"
+    },
+    {
+      "url": "https://gitlab.com/jixiejishu/HKL/-/raw/main/智能接口.json",
+      "name": "影视·单仓｜海豚智能接口（OK海豚 py 版，与常规版互为备份）"
+    },
+    {
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "name": "影视·单仓｜健康家用（64 站）"
+    },
+    {
       "url": "https://guovin.github.io",
       "name": "guovin.github.io"
     },
@@ -907,6 +1155,10 @@
     {
       "url": "https://hellogithub.com/en/repository/yichengchen/ATV-Bilibili-demo",
       "name": "hellogithub.com"
+    },
+    {
+      "url": "https://hk.gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
+      "name": "小米主"
     },
     {
       "url": "https://hrtv.118138.xyz",
@@ -929,10 +1181,6 @@
       "name": "iptv-org.github.io"
     },
     {
-      "url": "https://iptv.445569.xyz",
-      "name": "iptv.445569.xyz"
-    },
-    {
       "url": "https://iptv.445569.xyz/live.m3u",
       "name": "live.m3u"
     },
@@ -945,8 +1193,20 @@
       "name": "195.htm"
     },
     {
+      "url": "https://jiekou.netlify.app/svip.json",
+      "name": "影视·单仓｜时光 svip（约 246 站，维护存疑）"
+    },
+    {
       "url": "https://jihulab.com",
       "name": "jihulab.com"
+    },
+    {
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+      "name": "影视·单仓｜机缘巧盒凯弟1（lhw828 收录）"
+    },
+    {
+      "url": "https://jihulab.com/jyqhkd1/kai/-/raw/main/%E6%9C%BA%E7%BC%98%E5%B7%A7%E7%9B%92%E5%87%AF%E5%BC%9F.json",
+      "name": "影视·单仓｜机缘巧盒凯弟（lhw828 收录）"
     },
     {
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
@@ -1005,20 +1265,16 @@
       "name": "m.douban.com"
     },
     {
-      "url": "https://madou.club/md0180-4-%e5%a4%9c%e5%8b%a4%e7%97%85%e6%a0%8bep4-%e7%bb%88%e6%9e%81%e7%a7%81%e5%88%91%e6%80%a7%e5%a5%b4%e5%a4%a7%e5%a4%b1%e7%a6%81.html",
-      "name": "md0180-4-夜勤病栋ep4-终极私刑性奴大失禁.html"
-    },
-    {
       "url": "https://madou.club/mdsr0008-2-%e8%93%9d%e5%a4%a9%e8%88%aa%e7%a9%ba%e5%85%ac%e5%8f%b8%e7%9a%84%e7%a9%ba%e5%a7%90ep2-%e6%9d%83%e8%89%b2%e4%ba%a4%e6%98%93%e5%a4%9ap%e6%b8%b8%e6%88%8f.html",
       "name": "mdsr0008-2-蓝天航空公司的空姐ep2-权色交易多p游戏.html"
     },
     {
-      "url": "https://madou.club/mdwp0034-%e6%b7%ab%e8%a1%8c%e8%b6%85%e5%95%86-%e4%b8%8a%e7%8f%ad%e5%81%b7%e6%ac%a2%e5%a5%b3%e5%ba%97%e5%91%98.html",
-      "name": "mdwp0034-淫行超商-上班偷欢女店员.html"
-    },
-    {
       "url": "https://media.heshouyi.com",
       "name": "media.heshouyi.com"
+    },
+    {
+      "url": "https://mnyuer.github.io/tvbox-manager/static/clean/jsm.json",
+      "name": "影视·单仓｜jsm 全家桶（162 站）"
     },
     {
       "url": "https://movie.66608880.xyz",
@@ -1069,6 +1325,66 @@
       "name": "pan.baidu.com"
     },
     {
+      "url": "https://pan.quark.cn/s/045fc17ef5ac",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/1070dd2eae05",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/1402094fd9ad",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/26f53eb49a41",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/385dfc6f6c7c",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/45bcc7955ccb",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/45d979c26e42",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/4eac56275952",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/53d1a63da7a1",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/a009ec1248bb",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/ac50e411d051",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/bc1c594b54a5",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/c8565f299d61",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/cbbb8c3f0bbb",
+      "name": "pan.quark.cn"
+    },
+    {
+      "url": "https://pan.quark.cn/s/ee484cad75da",
+      "name": "pan.quark.cn"
+    },
+    {
       "url": "https://pan.xunlei.com/s/VP7zZhwczu2J23sd6JDW2uf_A1?pwd=mq59",
       "name": "pan.xunlei.com"
     },
@@ -1117,12 +1433,40 @@
       "name": "result.m3u"
     },
     {
+      "url": "https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg",
+      "name": "影视·单仓｜裤佬线路（加密壳，App 内贴地址用，还在更新）"
+    },
+    {
       "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "name": "iptv.m3u"
     },
     {
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
       "name": "单仓聚合.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
+      "name": "影视·单仓｜4K小盒子（53 站）"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
+      "name": "影视·单仓｜肥猫（40 站）"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
+      "name": "影视·单仓｜老刘备（234 站）"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
+      "name": "影视·单仓｜讴歌（12 站）"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/shiguang.json",
+      "name": "影视·多仓聚合｜拾光多仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json",
+      "name": "影视·多仓聚合｜九仓订阅（每日自动更新）"
     },
     {
       "url": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
@@ -1190,7 +1534,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
-      "name": "demo.json"
+      "name": "影视·单仓｜小米 demo（44 站）"
     },
     {
       "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/adult.json",
@@ -1203,6 +1547,10 @@
     {
       "url": "https://raw.githubusercontent.com/huangxd-/ForwardWidgets/refs/heads/main/widgets/danmu_auto.js",
       "name": "danmu_auto.js"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/letian1650/mybox/main/m.json",
+      "name": "影视·单仓｜letian1650（78 站/41 解析/29 直播，御TV 对照收录）"
     },
     {
       "url": "https://raw.githubusercontent.com/lugu123/MIraPlay/refs/heads/main/index.js.md5",
@@ -1234,7 +1582,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "name": "jsm.json"
+      "name": "影视·单仓｜QIST jsm（152 站，原仓地址，御TV 对照收录）"
     },
     {
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
@@ -1251,6 +1599,10 @@
     {
       "url": "https://raw.githubusercontent.com/tkdwbiao/iptv-api/master/output/result.txt",
       "name": "result.txt"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vcloudc/tvbox/main/tw/api.json",
+      "name": "影视·单仓｜毛驴 tw（115 站，原仓地址，御TV 对照收录）"
     },
     {
       "url": "https://raw.githubusercontent.com/wliqi495-create/jaychou123/refs/heads/main/yingshi/test1.json",
@@ -1274,7 +1626,11 @@
     },
     {
       "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
-      "name": "XC.json"
+      "name": "影视·单仓｜南风 XC（加密壳）"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zhoujck/config/main/box",
+      "name": "影视·单仓｜周J（26 站）"
     },
     {
       "url": "https://raw.githubusercontent.com/zxxlxj/rex-m/main/xijing-club/pppboom-adult.json",
@@ -1290,11 +1646,15 @@
     },
     {
       "url": "https://raw.liucn.cc/box/m.json",
-      "name": "m.json"
+      "name": "影视·单仓｜老刘备m（lhw828 收录）"
     },
     {
       "url": "https://rex.20110827.xyz/api/collections/catpaw.rex",
       "name": "catpaw.rex"
+    },
+    {
+      "url": "https://space.四次元.com",
+      "name": "备"
     },
     {
       "url": "https://su.ayang.nyc.mn",
@@ -1307,6 +1667,14 @@
     {
       "url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "name": "huyayqk.m3u"
+    },
+    {
+      "url": "https://szyyds.cn",
+      "name": "szyyds.cn"
+    },
+    {
+      "url": "https://szyyds.cn/tv/x.json",
+      "name": "🦓小马网络.CN"
     },
     {
       "url": "https://t.me",
@@ -1414,7 +1782,7 @@
     },
     {
       "url": "https://tv.xn--yhqu5zs87a.top",
-      "name": "tv.xn--yhqu5zs87a.top"
+      "name": "🧅菜妮丝.TOP"
     },
     {
       "url": "https://tvbox-public.gaoops.top/",
@@ -1481,6 +1849,10 @@
       "name": "woyou.pro"
     },
     {
+      "url": "https://woyou.pro/tv",
+      "name": "影视·单仓｜星河4K（82 站，御TV 对照收录）"
+    },
+    {
       "url": "https://www.252035.xyz/p/jsm.json",
       "name": "⚪PG⚪"
     },
@@ -1505,6 +1877,10 @@
       "name": "www.bilibili.com"
     },
     {
+      "url": "https://www.cttv.vip/ys/json/ctys.json",
+      "name": "影视·单仓｜刺桐娱乐（lhw828 收录）"
+    },
+    {
       "url": "https://www.example.com",
       "name": "www.example.com"
     },
@@ -1517,28 +1893,100 @@
       "name": "www.iyouhun.com"
     },
     {
+      "url": "https://www.iyouhun.com/tv/aowu",
+      "name": "影视·单仓｜游魂┃嗷呜（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/dj",
+      "name": "影视·单仓｜游魂┃短剧（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/dmc",
+      "name": "影视·单仓｜游魂┃动漫城（lhw828 收录）"
+    },
+    {
       "url": "https://www.iyouhun.com/tv/dongli",
-      "name": "www.iyouhun.com"
+      "name": "影视·单仓｜游魂┃东篱（lhw828 收录）"
     },
     {
       "url": "https://www.iyouhun.com/tv/duo",
       "name": "www.iyouhun.com"
     },
     {
+      "url": "https://www.iyouhun.com/tv/eyh",
+      "name": "影视·单仓｜游魂┃二月红（lhw828 收录）"
+    },
+    {
       "url": "https://www.iyouhun.com/tv/fm",
-      "name": "www.iyouhun.com"
+      "name": "影视·单仓｜游魂┃肥猫（lhw828 收录）"
     },
     {
       "url": "https://www.iyouhun.com/tv/fty",
-      "name": "www.iyouhun.com"
+      "name": "影视·单仓｜游魂┃饭太硬（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/fuma",
+      "name": "影视·单仓｜游魂┃驸马（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/fxz",
+      "name": "影视·单仓｜分享者 fxz（173 站，游魂分发，御TV 对照收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/gtly",
+      "name": "影视·单仓｜游魂┃高天流云（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/hjm",
+      "name": "影视·单仓｜游魂┃哈基米（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/lns",
+      "name": "影视·单仓｜游魂┃菜妮丝（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/my",
+      "name": "影视·单仓｜游魂┃摸鱼（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/nb",
+      "name": "影视·单仓｜游魂┃牛播一（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/newwex",
+      "name": "影视·单仓｜游魂┃王二小(新)（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/oktv",
+      "name": "影视·单仓｜OK内部（80 站，游魂分发，御TV 对照收录）"
     },
     {
       "url": "https://www.iyouhun.com/tv/pg",
-      "name": "www.iyouhun.com"
+      "name": "影视·单仓｜游魂┃PG（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/wex",
+      "name": "影视·单仓｜游魂┃王二小（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/xiaomi",
+      "name": "影视·单仓｜游魂┃小米（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/ys",
+      "name": "影视·单仓｜游魂┃余生（lhw828 收录）"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/zx",
+      "name": "影视·单仓｜游魂┃真心（lhw828 收录）"
     },
     {
       "url": "https://www.keleshare.cn",
       "name": "www.keleshare.cn"
+    },
+    {
+      "url": "https://www.ls660.com/TV/chabeihu.json",
+      "name": "影视·单仓｜白茶杯狐（106 站，御TV 对照收录）"
     },
     {
       "url": "https://www.python.org/downloads/ios/",
@@ -1586,11 +2034,15 @@
     },
     {
       "url": "https://www.yingm.cc/dm/dm.json",
-      "name": "dm.json"
+      "name": "影视·单仓｜动漫专属（lhw828 收录）"
     },
     {
       "url": "https://www.饭太硬.cc/tv",
       "name": "👽饭太硬👿"
+    },
+    {
+      "url": "https://xiaolong69.github.io/tv/1.json",
+      "name": "影视·单仓｜自用版本（lhw828 收录）"
     },
     {
       "url": "https://xiaosage.361123.xyz/index.js.md5",
@@ -1603,6 +2055,14 @@
     {
       "url": "https://xn--i8sz35d1yr.top",
       "name": "xn--i8sz35d1yr.top"
+    },
+    {
+      "url": "https://xn--i8sz35d1yr.top/%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96",
+      "name": "影视·单仓｜盒子迷2026（lhw828 收录）"
+    },
+    {
+      "url": "https://xn--z7x900a.com",
+      "name": "肥猫线路（2.10） [在线]"
     },
     {
       "url": "https://yang-1989.eu.org",
@@ -1653,6 +2113,10 @@
       "name": "zdgxy888.top"
     },
     {
+      "url": "https://zhangqun1818.serv00.net/zq/api.json",
+      "name": "影视·单仓｜老张线路（lhw828 收录）"
+    },
+    {
       "url": "https://zhongyuan689.github.io/0816iptv/pz.json",
       "name": "pz.json"
     },
@@ -1670,7 +2134,7 @@
     },
     {
       "url": "https://ztha.top/TVBox/thdjk.json",
-      "name": "thdjk.json"
+      "name": "🎻整挺好啊.TOP"
     }
   ]
 }
