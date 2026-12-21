@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "http://10.0.0.139:5678/tvbox/my_ext_jar.json",
-      "name": "my_ext_jar.json"
-    },
-    {
-      "url": "http://119.29.74.55:2200",
-      "name": "119.29.74.55"
-    },
-    {
-      "url": "http://121.40.174.45:666",
-      "name": "121.40.174.45"
-    },
-    {
-      "url": "http://121.40.174.45:666/smdy?token=***",
-      "name": "121.40.174.45"
-    },
-    {
-      "url": "http://123",
-      "name": "0.0.0.123"
-    },
-    {
-      "url": "http://124.223.214.31:16/8888",
-      "name": "124.223.214.31"
-    },
-    {
-      "url": "http://124.223.214.31:55316",
-      "name": "124.223.214.31"
-    },
-    {
-      "url": "http://124.223.214.31:55316/9981",
-      "name": "124.223.214.31"
-    },
-    {
       "url": "http://124.71.19.220",
       "name": "124.71.19.220"
     },
@@ -45,184 +13,12 @@
       "name": "124.71.19.220"
     },
     {
-      "url": "http://124.71.19.220这个源里有直播源",
-      "name": "124.71.19.xn--220-l68d524hs7cn7qca444q020d5qe"
-    },
-    {
-      "url": "http://127.0.0.1",
-      "name": "127.0.0.1"
-    },
-    {
-      "url": "http://127.0.0.1:19979/chunk?",
-      "name": "127.0.0.1"
-    },
-    {
-      "url": "http://127.0.0.1:19981/chunk?",
-      "name": "127.0.0.1"
-    },
-    {
-      "url": "http://127.0.0.1:8080/",
-      "name": "127.0.0.1"
-    },
-    {
-      "url": "http://127.0.0.1:9321",
-      "name": "127.0.0.1"
-    },
-    {
-      "url": "http://127.0.0.1:9988/health",
-      "name": "127.0.0.1"
-    },
-    {
-      "url": "http://139.224.44.53:1234",
-      "name": "139.224.44.53"
-    },
-    {
-      "url": "http://140.210.14.201:666",
-      "name": "140.210.14.201"
-    },
-    {
-      "url": "http://140.210.14.201:666/0309.json",
-      "name": "0309.json"
-    },
-    {
       "url": "http://150.158.52.248",
       "name": "150.158.52.248"
     },
     {
-      "url": "http://166.0.198.156:5099",
-      "name": "166.0.198.156"
-    },
-    {
-      "url": "http://169.254.169.254/",
-      "name": "169.254.169.254"
-    },
-    {
       "url": "http://176868.cloud/4fb8f96c8b3cc31bd0dc0ae23512a75c/bfbfc9a8ae67c6d0617ec5d120c6d2cc/4a310d51536fea1afd0fb5eb377eb630/playlist.m3u",
       "name": "playlist.m3u"
-    },
-    {
-      "url": "http://192.168.0.145:8088",
-      "name": "192.168.0.145"
-    },
-    {
-      "url": "http://192.168.1.1/",
-      "name": "192.168.1.1"
-    },
-    {
-      "url": "http://192.168.1.10:5005",
-      "name": "192.168.1.10"
-    },
-    {
-      "url": "http://192.168.1.10:5666",
-      "name": "192.168.1.10"
-    },
-    {
-      "url": "http://192.168.1.10:8096",
-      "name": "192.168.1.10"
-    },
-    {
-      "url": "http://192.168.1.39:8888/bgcode/",
-      "name": "192.168.1.39"
-    },
-    {
-      "url": "http://192.168.10.1:5432/playlist.m3u",
-      "name": "playlist.m3u"
-    },
-    {
-      "url": "http://192.168.11.100:5678",
-      "name": "192.168.11.100"
-    },
-    {
-      "url": "http://192.168.222.200:7010",
-      "name": "192.168.222.200"
-    },
-    {
-      "url": "http://192.168.222.200:7013",
-      "name": "192.168.222.200"
-    },
-    {
-      "url": "http://192.168.31.253:5678",
-      "name": "192.168.31.253"
-    },
-    {
-      "url": "http://192.168.31.5:1905/interface.m3u",
-      "name": "interface.m3u"
-    },
-    {
-      "url": "http://192.168.31.6:8899",
-      "name": "192.168.31.6"
-    },
-    {
-      "url": "http://192.168.31.6:8899/live.m3u",
-      "name": "live.m3u"
-    },
-    {
-      "url": "http://192.168.31.6:8899/yingxia.json",
-      "name": "yingxia.json"
-    },
-    {
-      "url": "http://192.168.31.71:8899/live.m3u",
-      "name": "live.m3u"
-    },
-    {
-      "url": "http://192.168.31.71:8899/yingxia.json",
-      "name": "yingxia.json"
-    },
-    {
-      "url": "http://192.168.5.1:1905",
-      "name": "192.168.5.1"
-    },
-    {
-      "url": "http://192.168.5.55:8081/jxydiptv.txt",
-      "name": "jxydiptv.txt"
-    },
-    {
-      "url": "http://192.168.50.125:8767",
-      "name": "192.168.50.125"
-    },
-    {
-      "url": "http://192.168.50.125:8767/all.m3u",
-      "name": "all.m3u"
-    },
-    {
-      "url": "http://192.168.50.2:7023",
-      "name": "192.168.50.2"
-    },
-    {
-      "url": "http://192.168.6.66:1905",
-      "name": "192.168.6.66"
-    },
-    {
-      "url": "http://192.168.8.10:8767",
-      "name": "192.168.8.10"
-    },
-    {
-      "url": "http://192.168.8.11:8767",
-      "name": "192.168.8.11"
-    },
-    {
-      "url": "http://192.168.8.11:8767/all.m3u",
-      "name": "all.m3u"
-    },
-    {
-      "url": "http://192.168.8.155",
-      "name": "192.168.8.155"
-    },
-    {
-      "url": "http://192.168.8.155/data",
-      "name": "192.168.8.155"
-    },
-    {
-      "url": "http://192.168.8.1:",
-      "name": "192.168.8.1"
-    },
-    {
-      "url": "http://192.168.x.x:9988/health",
-      "name": "192.168.x.x"
-    },
-    {
-      "url": "http://202414.xyz:50003",
-      "name": "202414.xyz"
     },
     {
       "url": "http://20250508.xyz/link/abc.json",
@@ -233,48 +29,8 @@
       "name": "comicbox.js"
     },
     {
-      "url": "http://38.134.40.167:9100/sub/xzpsOpfumRG6/playlist.m3u",
-      "name": "playlist.m3u"
-    },
-    {
-      "url": "http://38.75.136.137:88",
-      "name": "38.75.136.137"
-    },
-    {
-      "url": "http://39.103.61.252:1230",
-      "name": "39.103.61.252"
-    },
-    {
-      "url": "http://39.103.61.252:1230//hsj_live.php?token=***",
-      "name": "hsj_live.php"
-    },
-    {
-      "url": "http://47.120.41.246:8025/vip/jar/zb.php",
-      "name": "zb.php"
-    },
-    {
-      "url": "http://47.96.82.41:5188",
-      "name": "47.96.82.41"
-    },
-    {
-      "url": "http://47.96.82.41:5188/rose/18/xgg.json",
-      "name": "xgg.json"
-    },
-    {
-      "url": "http://678",
-      "name": "0.0.2.166"
-    },
-    {
-      "url": "http://8.137.121.66:3306",
-      "name": "8.137.121.66"
-    },
-    {
       "url": "http://9280.kstore.vip/newwex.json",
       "name": "newwex.json"
-    },
-    {
-      "url": "http://IP:5678/tvbox/my_ext_jar.json",
-      "name": "my_ext_jar.json"
     },
     {
       "url": "http://ai.xn--4kq62z5rby2qupq9ub.top",
@@ -283,26 +39,6 @@
     {
       "url": "http://azai1314.top",
       "name": "azai1314.top"
-    },
-    {
-      "url": "http://box.ufuzi.com",
-      "name": "box.ufuzi.com"
-    },
-    {
-      "url": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/api.json",
-      "name": "api.json"
-    },
-    {
-      "url": "http://cat.999888123.xyz",
-      "name": "cat.999888123.xyz"
-    },
-    {
-      "url": "http://cat.999888987.xyz",
-      "name": "cat.999888987.xyz"
-    },
-    {
-      "url": "http://cat.xn--4kq62z5rby2qupq9ub.top",
-      "name": "cat.xn--4kq62z5rby2qupq9ub.top"
     },
     {
       "url": "http://fish.y456y.com",
@@ -325,30 +61,6 @@
       "name": "gh-proxy.org"
     },
     {
-      "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-      "name": "hb.xn--yet24tmq1a.site"
-    },
-    {
-      "url": "http://home.jundie.top:81",
-      "name": "home.jundie.top"
-    },
-    {
-      "url": "http://home.jundie.top:81/top98.json",
-      "name": "top98.json"
-    },
-    {
-      "url": "http://ip:5678/tvbox/my_ext.json",
-      "name": "my_ext.json"
-    },
-    {
-      "url": "http://jackyronin.vip:2233",
-      "name": "jackyronin.vip"
-    },
-    {
-      "url": "http://jackyronin.vip:2233/t4/config.json",
-      "name": "config.json"
-    },
-    {
       "url": "http://lg.cmvip.cn",
       "name": "lg.cmvip.cn"
     },
@@ -358,10 +70,6 @@
     },
     {
       "url": "http://m.ykimg.com/058400006752D68E13EB661322721E7F",
-      "name": "m.ykimg.com"
-    },
-    {
-      "url": "http://m.ykimg.com/058400006752D68E13EB661322721E7F,,,,2026-12-16T19:47:56+08:00,故事讲述了沧元界妖邪作乱",
       "name": "m.ykimg.com"
     },
     {
@@ -377,10 +85,6 @@
       "name": "m.ykimg.com"
     },
     {
-      "url": "http://nas:8096",
-      "name": "nas"
-    },
-    {
       "url": "http://new.xn--4kq62z5rby2qupq9ub.top",
       "name": "new.xn--4kq62z5rby2qupq9ub.top"
     },
@@ -389,44 +93,8 @@
       "name": "nm.4688888.xyz"
     },
     {
-      "url": "http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225829/index.m3u8这个直播…",
-      "name": "ott.fj.chinamobile.com"
-    },
-    {
-      "url": "http://ott.fj.chinamobile.com/PLTV/88888888/224/3221225829/index.m3u8这个直播源在aptv支持回看",
-      "name": "ott.fj.chinamobile.com"
-    },
-    {
-      "url": "http://p2-ad.adukwai.com/udata/pkg/9208098cceac4230a7f1550cb8e9057e.jpg,,,叶老酒,2026-12-16T19:46:34+08:00,这一日",
-      "name": "p2-ad.adukwai.com"
-    },
-    {
-      "url": "http://p2-ad.adukwai.com/udata/pkg/ab449382aafe4fb7a6aa2edb38e5e4cd.jpg,,,高峰,2026-12-16T19:47:55+08:00,整个宇宙分为域内宇宙和域外宇宙",
-      "name": "p2-ad.adukwai.com"
-    },
-    {
-      "url": "http://p5-ad.adukwai.com/udata/pkg/1ead6848872b4889bab8606dab92861a.jpg,小说改,,杨立冬,2026-12-16T19:24:20+08:00,前世叶云飞天资过人",
-      "name": "p5-ad.adukwai.com"
-    },
-    {
-      "url": "http://php.946985.filegear-sg.me",
-      "name": "php.946985.filegear-sg.me"
-    },
-    {
-      "url": "http://sorry.mianhuatang.asia:8899",
-      "name": "sorry.mianhuatang.asia"
-    },
-    {
-      "url": "http://szyyds.cn",
-      "name": "szyyds.cn"
-    },
-    {
       "url": "http://tv.999888987.xyz",
       "name": "tv.999888987.xyz"
-    },
-    {
-      "url": "http://tv.nxog.top/m",
-      "name": "tv.nxog.top"
     },
     {
       "url": "http://tv.xn--yhqu5zs87a.top",
@@ -437,32 +105,8 @@
       "name": "tvbox.xn--4kq62z5rby2qupq9ub.top"
     },
     {
-      "url": "http://tvv.tw",
-      "name": "tvv.tw"
-    },
-    {
-      "url": "http://www.52top.com.cn:678",
-      "name": "www.52top.com.cn"
-    },
-    {
-      "url": "http://www.88kanqiu.pw/live/133597/play",
-      "name": "www.88kanqiu.pw"
-    },
-    {
-      "url": "http://www.88kanqiu.us/live/132842/play",
-      "name": "www.88kanqiu.us"
-    },
-    {
-      "url": "http://www.cdnas.asia:40090",
-      "name": "www.cdnas.asia"
-    },
-    {
       "url": "http://www.cttv.vip/ys/json/ctys.json",
       "name": "ctys.json"
-    },
-    {
-      "url": "http://www.passwdwork.us.ci",
-      "name": "www.passwdwork.us.ci"
     },
     {
       "url": "http://www.xn--nsr30b.cc",
@@ -505,10 +149,6 @@
       "name": "www.y456y.com"
     },
     {
-      "url": "http://www.英格里希嗷呜.top/tv:",
-      "name": "www.xn--nsr30bl8nb2kyt7a8vs.top"
-    },
-    {
       "url": "http://xhztv.top",
       "name": "xhztv.top"
     },
@@ -523,10 +163,6 @@
     {
       "url": "http://xiang.hyperphp.com",
       "name": "xiang.hyperphp.com"
-    },
-    {
-      "url": "http://xiaoya.host:5678/d/",
-      "name": "xiaoya.host"
     },
     {
       "url": "http://xn--5mqx81b535a.com",
@@ -545,10 +181,6 @@
       "name": "xn--ihqu10cn4c.xn--v4q818bf34b.top"
     },
     {
-      "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/%E6%8E%A5%E5%8F%A3%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96",
-      "name": "xn--ihqu10cn4c.xn--z7x900a.live"
-    },
-    {
       "url": "http://xn--oev29b.top",
       "name": "xn--oev29b.top"
     },
@@ -563,18 +195,6 @@
     {
       "url": "http://xn--z7x900a.net/tv",
       "name": "xn--z7x900a.net"
-    },
-    {
-      "url": "http://xtbecdiken76214.duckdns.org:8080",
-      "name": "xtbecdiken76214.duckdns.org"
-    },
-    {
-      "url": "http://yydsok.com",
-      "name": "yydsok.com"
-    },
-    {
-      "url": "http://zhouyu713.gicp.net:53666/api/tvbox/config?format=json",
-      "name": "zhouyu713.gicp.net"
     },
     {
       "url": "http://ztha.top",
@@ -637,10 +257,6 @@
       "name": "饭太硬.json"
     },
     {
-      "url": "https://11405.kstore.space",
-      "name": "11405.kstore.space"
-    },
-    {
       "url": "https://11405.kstore.space/xiaye/qk4k.json",
       "name": "qk4k.json"
     },
@@ -653,32 +269,12 @@
       "name": "changqing.json"
     },
     {
-      "url": "https://13537.kstore.vip",
-      "name": "13537.kstore.vip"
-    },
-    {
-      "url": "https://15318.kstore.space",
-      "name": "15318.kstore.space"
-    },
-    {
-      "url": "https://15487.kstore.space/%E9%9F%B3%E4%B9%902.txt",
-      "name": "音乐2.txt"
-    },
-    {
-      "url": "https://15889.kstore.space",
-      "name": "15889.kstore.space"
-    },
-    {
       "url": "https://15889.kstore.space/yi.json",
       "name": "yi.json"
     },
     {
       "url": "https://16151.kstore.space",
       "name": "16151.kstore.space"
-    },
-    {
-      "url": "https://192.168.8.1:6008/disk1_part1/Movies",
-      "name": "192.168.8.1"
     },
     {
       "url": "https://37l4iox2wzchwtsvi76.traesite.cn",
@@ -697,24 +293,12 @@
       "name": "445569.pages.dev"
     },
     {
-      "url": "https://445569.pages.dev/https://raw.githubusercontent.com/apaodh/apaodh/refs/h…",
-      "name": "445569.pages.dev"
-    },
-    {
-      "url": "https://6296.kstore.vip",
-      "name": "6296.kstore.vip"
-    },
-    {
       "url": "https://6800.kstore.vip",
       "name": "6800.kstore.vip"
     },
     {
       "url": "https://6800.kstore.vip/fish.json",
       "name": "fish.json"
-    },
-    {
-      "url": "https://700sjro44343.vicp.fun",
-      "name": "700sjro44343.vicp.fun"
     },
     {
       "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
@@ -725,20 +309,8 @@
       "name": "tv.php"
     },
     {
-      "url": "https://8815.kstore.vip",
-      "name": "8815.kstore.vip"
-    },
-    {
       "url": "https://8815.kstore.vip/tvbox/wmz",
       "name": "8815.kstore.vip"
-    },
-    {
-      "url": "https://8960.kstore.space",
-      "name": "8960.kstore.space"
-    },
-    {
-      "url": "https://9280.kstore.space",
-      "name": "9280.kstore.space"
     },
     {
       "url": "https://9280.kstore.space/aiwex.json",
@@ -753,20 +325,12 @@
       "name": "newwex.json"
     },
     {
-      "url": "https://9280.kstore.vip",
-      "name": "9280.kstore.vip"
-    },
-    {
       "url": "https://9280.kstore.vip/aiwex.json",
       "name": "aiwex.json"
     },
     {
       "url": "https://9280.kstore.vip/cat/index.js.md5",
       "name": "index.js.md5"
-    },
-    {
-      "url": "https://9280.kstore.vip/cat/index.js.md5源配置是设备独立的",
-      "name": "9280.kstore.vip"
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -777,40 +341,12 @@
       "name": "wex.json"
     },
     {
-      "url": "https://9763.kstore.space/aowu.json",
-      "name": "aowu.json"
-    },
-    {
-      "url": "https://9763.kstore.vip",
-      "name": "9763.kstore.vip"
-    },
-    {
       "url": "https://9763.kstore.vip/aowu.json",
       "name": "aowu.json"
     },
     {
-      "url": "https://9877.kstore.space",
-      "name": "9877.kstore.space"
-    },
-    {
-      "url": "https://9877.kstore.space/sun.json",
-      "name": "sun.json"
-    },
-    {
       "url": "https://9to5mac.com/2026/02/09/carplay-video-ios-26/",
       "name": "9to5mac.com"
-    },
-    {
-      "url": "https://ET6jt3.github.io",
-      "name": "et6jt3.github.io"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/G70GLtSm99",
-      "name": "aka.doubaocdn.com"
-    },
-    {
-      "url": "https://aly2.tuchuangyun.top/autoupload/3wmba/other/tv/tigers/tvbox.json",
-      "name": "tvbox.json"
     },
     {
       "url": "https://amll.dev",
@@ -841,10 +377,6 @@
       "name": "apify.com"
     },
     {
-      "url": "https://appleinsider.com/articles/25/07/21/apple-quietly-adding-video-playback-to-carplay-in-ios-26",
-      "name": "appleinsider.com"
-    },
-    {
       "url": "https://apps.apple.com/app/id6806369955",
       "name": "apps.apple.com"
     },
@@ -853,32 +385,12 @@
       "name": "apps.apple.com"
     },
     {
-      "url": "https://atomhh86.github.io",
-      "name": "atomhh86.github.io"
-    },
-    {
       "url": "https://bili2233.cn/qgx6qTi",
       "name": "bili2233.cn"
     },
     {
-      "url": "https://bit.ly",
-      "name": "bit.ly"
-    },
-    {
       "url": "https://bit.ly/iptv-aptv",
       "name": "bit.ly"
-    },
-    {
-      "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
-      "name": "xpg.json"
-    },
-    {
-      "url": "https://bkbfdm.cenmo.fun/pc/video/list",
-      "name": "bkbfdm.cenmo.fun"
-    },
-    {
-      "url": "https://bkbfdm.cenmo.fun/pc/video/list?channel=21&limit=20&page=1&sort=weight",
-      "name": "bkbfdm.cenmo.fun"
     },
     {
       "url": "https://box.iqinu.com",
@@ -893,10 +405,6 @@
       "name": "tvbox.json"
     },
     {
-      "url": "https://cat.bady.top",
-      "name": "cat.bady.top"
-    },
-    {
       "url": "https://cat.shayin.cc.cd/vip/index.js.md5",
       "name": "index.js.md5"
     },
@@ -905,36 +413,12 @@
       "name": "wex.json"
     },
     {
-      "url": "https://catpaw.douer.me",
-      "name": "catpaw.douer.me"
-    },
-    {
       "url": "https://cdn.jsdelivr.net",
       "name": "cdn.jsdelivr.net"
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@​main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
-      "name": "单仓聚合.json"
-    },
-    {
-      "url": "https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@​main/dist/official.json",
-      "name": "official.json"
-    },
-    {
-      "url": "https://cdn.jsdelivr.net/gh/liu673cn/box@​main/m.json",
-      "name": "m.json"
-    },
-    {
-      "url": "https://cdn.jsdelivr.net/gh/zxsla/pyjuhe@​main/tvbox.json",
-      "name": "tvbox.json"
-    },
-    {
       "url": "https://cdn.jsdmirror.com",
       "name": "cdn.jsdmirror.com"
-    },
-    {
-      "url": "https://cdn.jsdmirror.com/gh/25175/tvyuan@​master/tvbox_full.json",
-      "name": "tvbox_full.json"
     },
     {
       "url": "https://cdn.qd.je",
@@ -949,10 +433,6 @@
       "name": "cdn09022024.gitlink.org.cn"
     },
     {
-      "url": "https://cf.ghproxy.cc/https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/tvbox2.json",
-      "name": "tvbox2.json"
-    },
-    {
       "url": "https://cfg.xiaokui.kz.ci",
       "name": "cfg.xiaokui.kz.ci"
     },
@@ -963,18 +443,6 @@
     {
       "url": "https://claude.com/claude-code",
       "name": "claude.com"
-    },
-    {
-      "url": "https://clun.top",
-      "name": "clun.top"
-    },
-    {
-      "url": "https://clun.top/box.json",
-      "name": "box.json"
-    },
-    {
-      "url": "https://clun.top/fun.json",
-      "name": "fun.json"
     },
     {
       "url": "https://cnb.cool",
@@ -1005,32 +473,12 @@
       "name": "datatracker.ietf.org"
     },
     {
-      "url": "https://dav.jianguoyun.com/dav/",
-      "name": "dav.jianguoyun.com"
-    },
-    {
-      "url": "https://dav.jianguoyun.com/dav/yinxia/",
-      "name": "dav.jianguoyun.com"
-    },
-    {
-      "url": "https://developer.apple.com/contact/request/networking-multicast",
-      "name": "developer.apple.com"
-    },
-    {
       "url": "https://developer.apple.com/documentation/carplay/requesting-carplay-entitlements",
       "name": "developer.apple.com"
     },
     {
-      "url": "https://dm.bady.top/d1mx",
-      "name": "dm.bady.top"
-    },
-    {
       "url": "https://dmk.abai.ccwu.cc/api/v1/abaibai",
       "name": "dmk.abai.ccwu.cc"
-    },
-    {
-      "url": "https://dmku.hls.one/",
-      "name": "dmku.hls.one"
     },
     {
       "url": "https://docker.jlbk.de5.net/tvboox/other.json",
@@ -1045,20 +493,8 @@
       "name": "live.m3u"
     },
     {
-      "url": "https://download.getmegaportal.com/yingxia/1.2.2/Yingxia-1.2.2-ios.ipa",
-      "name": "Yingxia-1.2.2-ios.ipa"
-    },
-    {
       "url": "https://download.getmegaportal.com/yingxia/test/ios17/Yingxia-1.7.3-ios17-test-b39208e.ipa",
       "name": "Yingxia-1.7.3-ios17-test-b39208e.ipa"
-    },
-    {
-      "url": "https://ds65.tv1288.xyz",
-      "name": "ds65.tv1288.xyz"
-    },
-    {
-      "url": "https://dy.2025225.xyz",
-      "name": "dy.2025225.xyz"
     },
     {
       "url": "https://eastscreen.tv",
@@ -1069,456 +505,8 @@
       "name": "iptvlist.php"
     },
     {
-      "url": "https://evilbilibili.com/x/v2/dm/web/seg.so?type=1&oid=任意数字",
-      "name": "seg.so"
-    },
-    {
-      "url": "https://example.com/iptv.m3u",
-      "name": "iptv.m3u"
-    },
-    {
-      "url": "https://fastlink.cokey.xyz/f/KoMkhW/xm.json",
-      "name": "xm.json"
-    },
-    {
       "url": "https://fastly.jsdelivr.net",
       "name": "fastly.jsdelivr.net"
-    },
-    {
-      "url": "https://fastly.jsdelivr.net/gh/CineYore/tvbox@​main/api.json",
-      "name": "api.json"
-    },
-    {
-      "url": "https://fastly.jsdelivr.net/gh/cxelva/xpg@​main/cxelva.json",
-      "name": "cxelva.json"
-    },
-    {
-      "url": "https://fastly.jsdelivr.net/gh/liu673cn/box@​main/m.json",
-      "name": "m.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B%E5%BD%B1%5D%E8%85%BE%E8%AE%AF.py",
-      "name": "[影]腾讯.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B%E5%BD%B1%5D%E9%BA%A6%E7%94%B0%E5%BD%B1%E9%99%A2.py",
-      "name": "[影]麦田影院.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B%E7%91%9F%5D%E6%80%A6%E7%84%B6%E5%BF%83%E5%8A%A8.py",
-      "name": "[瑟]怦然心动.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B%E7%91%9F%5D%E7%A5%9E%E7%A7%98%E7%94%B5%E5%BD%B1.py",
-      "name": "[瑟]神秘电影.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B%E7%91%9F%5D%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
-      "name": "[瑟]黄豆短剧.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B4K%5D%E4%BA%91%E6%92%AD.py",
-      "name": "[4K]云播.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B4K%5D%E5%BD%B1%E6%8E%A2%EF%BC%884k%E6%8E%A5%E5%8F%A3%E4%BF%AE%E5%A4%8D%E7%89%88%EF%BC%89.py",
-      "name": "[4K]影探（4k接口修复版）.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B4K%5D%E6%B2%B3%E8%B1%9A.py",
-      "name": "[4K]河豚.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%5B4K%5D%E7%89%87%E5%B8%9D.py",
-      "name": "[4K]片帝.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E4%B8%89%E7%BD%91%E5%A4%AE%E5%8D%AB%E8%A7%86gslb.m3u",
-      "name": "三网央卫视gslb.m3u"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E4%BA%94%E5%B9%B3%E5%8F%B0%E8%A7%A3%E6%9E%90%E7%89%88.py",
-      "name": "五平台解析版.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E4%BC%98%E8%B4%A8.txt",
-      "name": "优质.txt"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
-      "name": "单仓聚合.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%90%83%E7%93%9C%E7%BD%91.py",
-      "name": "吃瓜网.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%90%AC%E5%8F%8B%E5%90%AC%E4%B9%A6.py",
-      "name": "听友听书.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C.json",
-      "name": "咕噜咕噜.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C4K%E4%BF%AE%E5%A4%8D%E7%89%88.py",
-      "name": "咕噜咕噜4K修复版.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%AE%8C%E7%BE%8E%E5%BD%B1%E9%99%A2.py",
-      "name": "完美影院.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%B0%8F%E9%BB%84%E4%B9%A6-xchina-lat.py",
-      "name": "小黄书-xchina-lat.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%B0%A4%E7%89%A9%E7%99%BE%E7%A7%91.py",
-      "name": "尤物百科.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%B1%B1%E4%B8%9C%E7%A7%BB%E5%8A%A8%E5%8D%95%E6%92%AD.m3u",
-      "name": "山东移动单播.m3u"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%BD%B1%E6%8E%A2%E8%81%9A%E5%90%88%E5%A2%9E%E5%8A%A0%E7%89%87%E5%B8%9D%E6%B2%B3%E8%B1%9A.py",
-      "name": "影探聚合增加片帝河豚.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%BD%B1%E6%8E%A2%E8%81%9A%E5%90%88.py",
-      "name": "影探聚合.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%BD%B1%E6%8E%A22026.10.31%E5%B7%B2%E4%BF%AE%E5%A4%8D.py",
-      "name": "影探2026.10.31已修复.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E5%BD%B1%E6%8E%A24K.py",
-      "name": "影探4K.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%90%9C%E5%89%A7AI.py",
-      "name": "搜剧AI.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%90%9C%E5%89%A7Ai.py",
-      "name": "搜剧Ai.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%98%A0%E5%8C%A3_%E9%BB%91%E6%A1%83%E7%9F%AD%E5%89%A7.js",
-      "name": "映匣_黑桃短剧.js"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%9E%AB%E5%8F%B64K(1).py",
-      "name": "枫叶4K(1).py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%9E%AB%E5%8F%B64k%E5%BD%B1%E9%99%A2.py",
-      "name": "枫叶4k影院.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%9F%9A%E5%AD%90%E7%9F%AD%E5%89%A7%20(1).py",
-      "name": "柚子短剧 (1).py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%A9%98%E6%B1%81%E8%A7%86%E9%A2%91.py",
-      "name": "橘汁视频.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%A9%98%E6%B1%81%E8%A7%86%E9%A2%914K%20(1)(1).py",
-      "name": "橘汁视频4K (1)(1).py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%A9%98%E6%B1%81%E8%A7%86%E9%A2%914K.py",
-      "name": "橘汁视频4K.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%A9%99%E5%AD%90%E7%9F%AD%E5%89%A7.py",
-      "name": "橙子短剧.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%A9%99%E6%9E%9C%E7%9F%AD%E5%89%A7%F0%9F%94%9E.py",
-      "name": "橙果短剧🔞.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%B5%B7%E9%87%8F%E7%9B%B4%E6%92%AD%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3.json",
-      "name": "海量直播聚合接口.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%B5%B7%E9%87%8F%E9%87%87%E9%9B%86%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3.json",
-      "name": "海量采集聚合接口.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%B5%B7%E9%87%8Fpy%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3.json",
-      "name": "海量py聚合接口.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E6%BC%94%E5%94%B1%E4%BC%9A.js",
-      "name": "演唱会.js"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%89%87%E5%B8%9D4K.py",
-      "name": "片帝4K.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%8C%AB%E6%BA%90%E7%BB%BC%E5%90%88-%E6%98%A0%E5%8C%A3.json",
-      "name": "猫源综合-映匣.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%99%BD%E6%B4%8B%E5%BD%B1%E9%99%A2.py",
-      "name": "白洋影院.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%9B%B4%E6%92%AD%E7%94%B5%E8%A7%86.py",
-      "name": "直播电视.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%9B%B4%E6%92%AD.txt",
-      "name": "直播.txt"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%9C%9F%E6%9E%9C%E9%89%B4%E5%8F%AF%E8%83%BD%E8%A6%81%E9%AD%94%E6%B3%95.py",
-      "name": "真果鉴可能要魔法.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%9C%9F%E6%9E%9C%E9%89%B4.py",
-      "name": "真果鉴.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%A6%81%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
-      "name": "禁果短剧.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E4%BF%AE%E5%A4%8D%E7%89%88.py",
-      "name": "红果短剧修复版.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E8%AE%A2%E9%98%85-%E6%AD%A3%E7%BB%8F%E5%85%A8%E9%87%8F-%E5%B7%B2%E5%A1%AB.json",
-      "name": "红果短剧订阅-正经全量-已填.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7(%E5%BC%B9%E5%B9%95%E6%98%BE%E5%AD%A3)%E6%96%B0_%E4%BF%AE%E5%A4%8D%E7%89%88.py",
-      "name": "红果短剧(弹幕显季)新_修复版.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7(%E5%BC%B9%E5%B9%95+%E6%98%BE%E5%AD%A3%E7%89%88).py",
-      "name": "红果短剧(弹幕+显季版).py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7(%E5%BC%B9%E5%B9%95+%E6%98%BE%E5%AD%A3).py",
-      "name": "红果短剧(弹幕+显季).py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E7%BA%A2%E6%9E%9C.py",
-      "name": "红果.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E8%81%9A%E5%90%88%E7%9F%AD%E5%89%A7%E6%88%90%E4%BA%BA%E7%89%88.py",
-      "name": "聚合短剧成人版.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E8%81%9A%E5%90%88%E7%9F%AD%E5%89%A7%E6%AD%A3%E7%BB%8F%E7%89%88.py",
-      "name": "聚合短剧正经版.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E8%90%9D%E8%8E%89%E5%B2%9B.py",
-      "name": "萝莉岛.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E8%93%9D%E5%85%89%E8%B5%84%E6%BA%90.py",
-      "name": "蓝光资源.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E8%98%91%E8%8F%87%E5%BD%B1%E9%99%A2.py",
-      "name": "蘑菇影院.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E9%87%8E%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
-      "name": "野果短剧.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E9%BA%A6%E7%94%B0%E5%BD%B1%E9%99%A2.py",
-      "name": "麦田影院.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E9%BA%BB%E8%B1%86%E7%A4%BE.py",
-      "name": "麻豆社.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E9%BB%84%E6%9E%9C%E5%89%A7%E5%9C%BA.py",
-      "name": "黄果剧场.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E9%BB%84%E6%9E%9C%E7%9F%AD%E5%89%A7%202.py",
-      "name": "黄果短剧 2.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E9%BB%84%E6%9E%9C.js",
-      "name": "黄果.js"
-    },
-    {
-      "url": "https://files.yingxia.invalid/%E9%BB%84%E8%B1%86.py",
-      "name": "黄豆.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/19.json.txt",
-      "name": "19.json.txt"
-    },
-    {
-      "url": "https://files.yingxia.invalid/4k%E8%81%9A%E5%90%88%EF%BC%88%E7%BA%A7%E6%95%B0%E4%BC%98%E5%8C%96%EF%BC%89.py",
-      "name": "4k聚合（级数优化）.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/51%E5%90%83%E7%93%9C%E6%BD%87%E6%B4%92.py",
-      "name": "51吃瓜潇洒.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/56%E4%B8%AA%E5%8F%AF%E7%94%A88%E6%9C%8820%E6%97%A5%E6%BA%90.json",
-      "name": "56个可用8月20日源.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/5x5x.py",
-      "name": "5x5x.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/718%E5%90%83%E7%93%9C.py",
-      "name": "718吃瓜.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/91%20%E7%9F%AD%E5%89%A7.py",
-      "name": "91 短剧.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/91%E5%90%83%E7%93%9C%E4%B8%AD%E5%BF%83%E7%BB%88%E6%9E%81%E5%AE%8C%E7%BE%8E%E7%89%88.py",
-      "name": "91吃瓜中心终极完美版.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/91%E5%90%83%E7%93%9C%E5%BD%B1%E8%A7%86-%E4%B8%89%E7%AB%AF%E7%88%AC%E8%99%AB.py",
-      "name": "91吃瓜影视-三端爬虫.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/Adult.m3u",
-      "name": "Adult.m3u"
-    },
-    {
-      "url": "https://files.yingxia.invalid/CMS%E9%9B%86%E5%90%88%E4%B8%8D%E6%AD%A3%E7%BB%8F.json",
-      "name": "CMS集合不正经.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/GetAV(%E5%BC%80%E6%A2%AF)%5BVPN%5D.py",
-      "name": "GetAV(开梯)[VPN].py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/Hanime1(%E7%A2%8E%E7%89%87%E5%8C%96%E5%AD%98%E5%82%A8v18).py",
-      "name": "Hanime1(碎片化存储v18).py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/Kishuto.py",
-      "name": "Kishuto.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/LIBVIO.js",
-      "name": "LIBVIO.js"
-    },
-    {
-      "url": "https://files.yingxia.invalid/MissAV.py",
-      "name": "MissAV.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/Pornavhd.py",
-      "name": "Pornavhd.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/TMDB%E5%A4%9A%E7%BA%BF%E5%BD%B1%E8%A7%86.py",
-      "name": "TMDB多线影视.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/TVB%E4%BA%91%E6%92%AD%E4%BB%A3%E7%90%86%E7%89%88@​easy.py",
-      "name": "TVB云播代理版@​easy.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/Twitter%E7%B2%BE%E9%80%89.py",
-      "name": "Twitter精选.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/badnews.py",
-      "name": "badnews.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/cmcc%202.m3u",
-      "name": "cmcc 2.m3u"
-    },
-    {
-      "url": "https://files.yingxia.invalid/config.json",
-      "name": "config.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/heitao.js",
-      "name": "heitao.js"
-    },
-    {
-      "url": "https://files.yingxia.invalid/index.js",
-      "name": "index.js"
-    },
-    {
-      "url": "https://files.yingxia.invalid/live%20stable%20fix4.py",
-      "name": "live stable fix4.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/official.json",
-      "name": "official.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/one%E4%B8%80%E4%B8%AA.yingxia.t3.js",
-      "name": "one一个.yingxia.t3.js"
-    },
-    {
-      "url": "https://files.yingxia.invalid/one.js",
-      "name": "one.js"
-    },
-    {
-      "url": "https://files.yingxia.invalid/one.py",
-      "name": "one.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/ph_only_update.m3u",
-      "name": "ph_only_update.m3u"
-    },
-    {
-      "url": "https://files.yingxia.invalid/test1.json",
-      "name": "test1.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/tvbox-standalone.json",
-      "name": "tvbox-standalone.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/tvbox.json",
-      "name": "tvbox.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/tvbox_%E4%B8%89%E5%B9%B3%E5%8F%B0%E7%9B%B4%E6%92%AD%E6%BA%90.json",
-      "name": "tvbox_三平台直播源.json"
-    },
-    {
-      "url": "https://files.yingxia.invalid/xhy.py",
-      "name": "xhy.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/xxx%E8%B5%84%E6%BA%90.py",
-      "name": "xxx资源.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/yingxia_hls.m3u",
-      "name": "yingxia_hls.m3u"
-    },
-    {
-      "url": "https://files.yingxia.invalid/youtube-sabr1023.py",
-      "name": "youtube-sabr1023.py"
-    },
-    {
-      "url": "https://files.yingxia.invalid/华视界.py",
-      "name": "华视界.py"
     },
     {
       "url": "https://freetv.us.ci",
@@ -1551,10 +539,6 @@
     {
       "url": "https://gcore.jsdelivr.net",
       "name": "gcore.jsdelivr.net"
-    },
-    {
-      "url": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@​master/js.json",
-      "name": "js.json"
     },
     {
       "url": "https://gh-proxy.cc",
@@ -1609,10 +593,6 @@
       "name": "yw.json"
     },
     {
-      "url": "https://gh-proxy.net/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
-      "name": "XC.json"
-    },
-    {
       "url": "https://gh-proxy.org",
       "name": "gh-proxy.org"
     },
@@ -1653,120 +633,16 @@
       "name": "hjmdj.json"
     },
     {
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hajimi688/hhhhhjjdd/refs…",
-      "name": "gh-proxy.org"
-    },
-    {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mafly.m3u",
       "name": "mafly.m3u"
-    },
-    {
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/flower/latest.js这个洛雪源安卓上是可以播放的",
-      "name": "gh-proxy.org"
-    },
-    {
-      "url": "https://gh-proxy.org/https://raw.gi…",
-      "name": "gh-proxy.org"
     },
     {
       "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
       "name": "demo.json"
     },
     {
-      "url": "https://gh.aptv.app",
-      "name": "gh.aptv.app"
-    },
-    {
-      "url": "https://gh.aptv.app/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "name": "iptv.m3u"
-    },
-    {
-      "url": "https://gh.aptv.app/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
-      "name": "ipv4.m3u"
-    },
-    {
-      "url": "https://gh.dpik.top",
-      "name": "gh.dpik.top"
-    },
-    {
       "url": "https://gh.dpik.top/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
       "name": "demo.json"
-    },
-    {
-      "url": "https://ghfast.top",
-      "name": "ghfast.top"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/douer/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/androwsc/catvod/refs/heads/main/ad/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json",
-      "name": "fun.json"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/fun.json",
-      "name": "fun.json"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/fangkuia/XPTV/refs/heads/main/dist/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/master/fty.json",
-      "name": "fty.json"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/9918.json",
-      "name": "9918.json"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/wangdacui003/hmtv/main/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/yuanwango/main/18caiji.json",
-      "name": "18caiji.json"
-    },
-    {
-      "url": "https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
-      "name": "jsm.json"
-    },
-    {
-      "url": "https://ghproxy.net",
-      "name": "ghproxy.net"
-    },
-    {
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/douer/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/healthy.json",
-      "name": "healthy.json"
-    },
-    {
-      "url": "https://ghps.cc",
-      "name": "ghps.cc"
     },
     {
       "url": "https://gist.githubusercontent.com",
@@ -1785,19 +661,7 @@
       "name": "iptv.m3u"
     },
     {
-      "url": "https://gitee.com/wgq11/main/raw/tv/dan.json",
-      "name": "dan.json"
-    },
-    {
-      "url": "https://github.catvod.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/tvbox.json",
-      "name": "tvbox.json"
-    },
-    {
       "url": "https://github.com/CharlesPikachu/musicdl",
-      "name": "github.com"
-    },
-    {
-      "url": "https://github.com/CharlesPikac…",
       "name": "github.com"
     },
     {
@@ -1821,10 +685,6 @@
       "name": "github.com"
     },
     {
-      "url": "https://github.com/Kieux/tvbox-silicon/actions/workflows/compile-7128.yml",
-      "name": "compile-7128.yml"
-    },
-    {
       "url": "https://github.com/Lakr233/ColorfulX",
       "name": "github.com"
     },
@@ -1834,14 +694,6 @@
     },
     {
       "url": "https://github.com/LittleSurvival/copymanga-copy20",
-      "name": "github.com"
-    },
-    {
-      "url": "https://github.com/LucasLu-97",
-      "name": "github.com"
-    },
-    {
-      "url": "https://github.com/OpenListTeam/OpenList-Mobile/releases项目",
       "name": "github.com"
     },
     {
@@ -1921,10 +773,6 @@
       "name": "github.com"
     },
     {
-      "url": "https://github.com/jo32/tvbox-silicon/compare/main...claude/issue-23-20261019-1404?quick_pull=1&title=Center%20system-image%20site%20icons%20on%20older%20macOS&body=Fixes%20%2323.%20Sizes%20the%20SF%20Symbol%20in%20MonogramIcon%20by%20frame%20instead%20of%20font%20so%20it%20is%20centered%20on%20macOS%20before%2026.%0A%0AGenerated%20with%20%5BClaude%20Code%5D(https%3A%2F%2Fclaude.ai%2Fcode)",
-      "name": "github.com"
-    },
-    {
       "url": "https://github.com/jo32/tvbox-silicon/issues/16",
       "name": "github.com"
     },
@@ -1958,26 +806,6 @@
     },
     {
       "url": "https://github.com/jo32/tvbox-silicon/pull/425:",
-      "name": "github.com"
-    },
-    {
-      "url": "https://github.com/jo32/tvbox-silicon/pull/5463（含单元测试",
-      "name": "github.com"
-    },
-    {
-      "url": "https://github.com/jo32/tvbox-silicon/tree/autofix/2026-10-27-issue-159",
-      "name": "github.com"
-    },
-    {
-      "url": "https://github.com/jo32/tvbox-silicon/tree/autofix/2026-10-31-issue-273-mkv-compat",
-      "name": "github.com"
-    },
-    {
-      "url": "https://github.com/jo32/tvbox-silicon/tree/claude/issue-23-20261019-1404",
-      "name": "github.com"
-    },
-    {
-      "url": "https://github.com/jyotiprakash101/nuvio-badge-kit这个",
       "name": "github.com"
     },
     {
@@ -2057,10 +885,6 @@
       "name": "github.com"
     },
     {
-      "url": "https://github.com/zhiqiangwong/tvbox-silicon/releases/download/untagged-9f95d1fb286882db4134/Yingxia-1.8.6-iOS16-beta.1.ipa",
-      "name": "Yingxia-1.8.6-iOS16-beta.1.ipa"
-    },
-    {
       "url": "https://gitlab.com",
       "name": "gitlab.com"
     },
@@ -2077,40 +901,12 @@
       "name": "hellogithub.com"
     },
     {
-      "url": "https://host/emby",
-      "name": "host"
-    },
-    {
       "url": "https://hrtv.118138.xyz",
       "name": "hrtv.118138.xyz"
     },
     {
-      "url": "https://i0.hdslb.com/bfs/bangumi/image/c775ab901cd6a5e8c8fb02af53605f497af0107a.png@660w_884h.webp,,,,2026-12-16T19:47:06+08:00",
-      "name": "i0.hdslb.com"
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/bangumi/image/d04ef237f4adc12117237fe870fc860b13eb78ff.jpg@660w_884h.webp,,,,2026-12-16T19:39:16+08:00",
-      "name": "i0.hdslb.com"
-    },
-    {
-      "url": "https://i2.hdslb.com/bfs/bangumi/image/e0998a5a28ba78e634778cf496a15440a74c8953.png@660w_884h.webp,,,,2026-12-16T19:49:16+08:00",
-      "name": "i2.hdslb.com"
-    },
-    {
       "url": "https://id5zcqyw0gaj9c.1yunpan.com/%E5%BE%BD%E7%AB%A0%E8%81%9A%E5%90%88(16%E7%BB%84%2B1650%E4%B8%AA%E5%BE%BD%E7%AB%A0)-badges.json",
       "name": "徽章聚合(16组+1650个徽章)-badges.json"
-    },
-    {
-      "url": "https://id5zcqyw0gaj9c.1yunpan.com/%E5%BE%BD%E7%AB%A0%E8%81%9A%E5%90%88(16%E7%B…",
-      "name": "id5zcqyw0gaj9c.1yunpan.com"
-    },
-    {
-      "url": "https://image.tmdb.org/t/p/",
-      "name": "image.tmdb.org"
-    },
-    {
-      "url": "https://images.tmdb.org/t/p/",
-      "name": "images.tmdb.org"
     },
     {
       "url": "https://iptv-hub-q7m2.web.zaka.live",
@@ -2133,52 +929,12 @@
       "name": "live.m3u"
     },
     {
-      "url": "https://iptv.catvod.com",
-      "name": "iptv.catvod.com"
-    },
-    {
-      "url": "https://iptv.catvod.com/guo.json源内的部分源出现的显示截图",
-      "name": "iptv.catvod.com"
-    },
-    {
-      "url": "https://iptv.local",
-      "name": "iptv.local"
-    },
-    {
-      "url": "https://iptv.local/api/live/http/rtp2httpd",
-      "name": "iptv.local"
-    },
-    {
-      "url": "https://iptv.local/tvbox.json",
-      "name": "tvbox.json"
-    },
-    {
-      "url": "https://iptv.yang-1989.xyz/myTV/playlist.m3u",
-      "name": "playlist.m3u"
-    },
-    {
       "url": "https://iptv.yang-1989.xyz/playlist.m3u",
       "name": "playlist.m3u"
     },
     {
       "url": "https://ithome.com/0/761/195.htm",
       "name": "195.htm"
-    },
-    {
-      "url": "https://itv.aptv.app/china-iptv/hljdx.m3u",
-      "name": "hljdx.m3u"
-    },
-    {
-      "url": "https://jable.tv/videos/dass-848/",
-      "name": "jable.tv"
-    },
-    {
-      "url": "https://jable.tv/videos/mida-776/",
-      "name": "jable.tv"
-    },
-    {
-      "url": "https://javzimu.com/",
-      "name": "javzimu.com"
     },
     {
       "url": "https://jihulab.com",
@@ -2193,24 +949,8 @@
       "name": "jijietvbox.lol"
     },
     {
-      "url": "https://jijietvbox.lol/jieluntan-fty.json",
-      "name": "jieluntan-fty.json"
-    },
-    {
-      "url": "https://jkunzyapi.com/api.php/provide/vod比如这个源",
-      "name": "jkunzyapi.com"
-    },
-    {
       "url": "https://jsnzkpg.de5.net",
       "name": "jsnzkpg.de5.net"
-    },
-    {
-      "url": "https://jsnzkpg.de5.net/all.m3u",
-      "name": "all.m3u"
-    },
-    {
-      "url": "https://jx.777jiexi.com/player/?url=",
-      "name": "jx.777jiexi.com"
     },
     {
       "url": "https://keiyoushi.github.io/docs/guides/getting-started",
@@ -2223,14 +963,6 @@
     {
       "url": "https://legado.aoaostar.com/sources/b778fe6b.json",
       "name": "b778fe6b.json"
-    },
-    {
-      "url": "https://live.catvod.com/playlist.m3u?tk=55a84481a45adf6c658c5840c7617618",
-      "name": "playlist.m3u"
-    },
-    {
-      "url": "https://live.hacks.tools",
-      "name": "live.hacks.tools"
     },
     {
       "url": "https://live.my996.de5.net/all.m3u",
@@ -2257,20 +989,8 @@
       "name": "iptv.m3u"
     },
     {
-      "url": "https://logvar.hhht.cc.cd/87654321搜索到的“喜人奇妙夜",
-      "name": "logvar.hhht.cc.cd"
-    },
-    {
       "url": "https://m.douban.com/movie/",
       "name": "m.douban.com"
-    },
-    {
-      "url": "https://m.douban.com/rexxar/api/v2/subject_collection/",
-      "name": "m.douban.com"
-    },
-    {
-      "url": "https://madou.club/blx0072-%e9%87%8d%e7%b2%be%e6%83%a9%e7%bd%9a%e6%8b%9c%e9%87%91%e5%a5%b3-%e6%83%85%e6%ac%b2%e6%b8%b8%e6%88%8f%e4%b8%80%e8%af%95%e4%b8%8a%e6%b7%ab.html",
-      "name": "blx0072-重精惩罚拜金女-情欲游戏一试上淫.html"
     },
     {
       "url": "https://madou.club/md0180-4-%e5%a4%9c%e5%8b%a4%e7%97%85%e6%a0%8bep4-%e7%bb%88%e6%9e%81%e7%a7%81%e5%88%91%e6%80%a7%e5%a5%b4%e5%a4%a7%e5%a4%b1%e7%a6%81.html",
@@ -2285,20 +1005,8 @@
       "name": "mdwp0034-淫行超商-上班偷欢女店员.html"
     },
     {
-      "url": "https://madou.club/msd203-%e6%98%a5%e8%8a%82%e8%bf%94%e4%b9%a1%e9%81%87%e7%a9%b7%e5%b1%8c%e4%b8%9d%e5%8f%98%e5%af%8c%e5%b0%91-%e6%b0%94%e8%b4%a8%e5%a5%b3%e7%a5%9e%e6%8a%95%e6%80%80%e9%80%81%e6%8a%b1.html",
-      "name": "msd203-春节返乡遇穷屌丝变富少-气质女神投怀送抱.html"
-    },
-    {
       "url": "https://media.heshouyi.com",
       "name": "media.heshouyi.com"
-    },
-    {
-      "url": "https://media.heshouyi.com/api/tvbox/subscription?token=***",
-      "name": "media.heshouyi.com"
-    },
-    {
-      "url": "https://mnyuer.github.io",
-      "name": "mnyuer.github.io"
     },
     {
       "url": "https://movie.66608880.xyz",
@@ -2313,18 +1021,6 @@
       "name": "mtv.zhcn.xyz"
     },
     {
-      "url": "https://mursor.ottiptv.cc",
-      "name": "mursor.ottiptv.cc"
-    },
-    {
-      "url": "https://mursor.ottiptv.cc/iptv.m3u?userid=***&sign=***&auth_token=***",
-      "name": "iptv.m3u"
-    },
-    {
-      "url": "https://muse.ai/files/1429853083538739/1220026554031542/9xu9w8hieddx6hxg8r8ejcne/mingming-tvbox.json",
-      "name": "mingming-tvbox.json"
-    },
-    {
       "url": "https://mwm.ai/apps/miraplay/6749287494",
       "name": "mwm.ai"
     },
@@ -2333,52 +1029,12 @@
       "name": "mwm.ai"
     },
     {
-      "url": "https://nba.3691065.site",
-      "name": "nba.3691065.site"
-    },
-    {
-      "url": "https://nba.3691065.site/sub?token=***",
-      "name": "nba.3691065.site"
-    },
-    {
       "url": "https://nm.4688888.xyz",
       "name": "nm.4688888.xyz"
     },
     {
       "url": "https://nxog.tvdog.top",
       "name": "nxog.tvdog.top"
-    },
-    {
-      "url": "https://ob.lb376.vip/api/subscription/2035872536473899008/tvbox2?token=***",
-      "name": "ob.lb376.vip"
-    },
-    {
-      "url": "https://omnibox.wxnlq520.ccwu.cc",
-      "name": "omnibox.wxnlq520.ccwu.cc"
-    },
-    {
-      "url": "https://p0.meituan.net/imgupload/0e90fab2234b4e91ad6dd7374d68aca453357.jpg,,,,2026-12-16T17:31:51+08:00,大雪覆门",
-      "name": "p0.meituan.net"
-    },
-    {
-      "url": "https://p0.meituan.net/imgupload/a008415baa6bd2ec14fae817863bfd6651462.jpg,小说改,,,2026-12-16T19:49:35+08:00,十年前",
-      "name": "p0.meituan.net"
-    },
-    {
-      "url": "https://p0.meituan.net/imgupload/d9ec3302014811c8b81d706bc39a583d47949.jpg,,,王朋交,2026-12-16T19:18:09+08:00,雪王来到陌生都市",
-      "name": "p0.meituan.net"
-    },
-    {
-      "url": "https://p0.meituan.net/imgupload/fff812303af8995a8269c121463c3ac077320.jpg,玄幻,,,2026-12-16T19:50:50+08:00,仙界至暗",
-      "name": "p0.meituan.net"
-    },
-    {
-      "url": "https://p0.meituan.net/sharerelationpicture/389ce785449e34c18b73380117a82e9850949.jpg,泡面,,,2026-12-16T19:48:35+08:00,灵武大陆",
-      "name": "p0.meituan.net"
-    },
-    {
-      "url": "https://p0.meituan.net/sharerelationpicture/58ca6b14a49a7cc344fbf44e84d4faa8140903.jpg,奇幻,,,2026-12-16T19:49:51+08:00",
-      "name": "p0.meituan.net"
     },
     {
       "url": "https://pan.baidu.com/s/1-Iz9SYH-MvcF_LJgQMLhSg?pwd=ffy9",
@@ -2401,108 +1057,12 @@
       "name": "pan.baidu.com"
     },
     {
-      "url": "https://pan.quark.cn/s/045fc17ef5ac",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/1070dd2eae05",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/1402094fd9ad",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/26f53eb49a41",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/385dfc6f6c7c",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/45bcc7955ccb",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/45d979c26e42",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/4eac56275952",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/53d1a63da7a1",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/59611cba9985",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/a009ec1248bb",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/ac50e411d051",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/bc1c594b54a5",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/c8565f299d61",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/cbbb8c3f0bbb",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/ee484cad75da",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/fef797ab6687",
-      "name": "pan.quark.cn"
-    },
-    {
       "url": "https://pan.xunlei.com/s/VP7zZhwczu2J23sd6JDW2uf_A1?pwd=mq59",
       "name": "pan.xunlei.com"
     },
     {
       "url": "https://paste.c-net.org/MinersExhibits",
       "name": "paste.c-net.org"
-    },
-    {
-      "url": "https://php.946985.filegear-sg.me",
-      "name": "php.946985.filegear-sg.me"
-    },
-    {
-      "url": "https://php.946985.filegear-sg.me/jackTV.m3u",
-      "name": "jackTV.m3u"
-    },
-    {
-      "url": "https://pic0.iqiyipic.com/image/20260708/5d/85/a_101189109_m_601_m3_579_772.avif,,,,2026-12-16T19:49:35+08:00",
-      "name": "pic0.iqiyipic.com"
-    },
-    {
-      "url": "https://pic5.iqiyipic.com/image/20260611/f5/71/a_100852832_m_601_m2_579_772.avif,,,,2026-12-16T19:43:29+08:00",
-      "name": "pic5.iqiyipic.com"
-    },
-    {
-      "url": "https://pic9.iqiyipic.com/image/20261010/11/27/a_101638101_m_601_m2_579_772.avif,,,,2026-12-16T19:46:59+08:00",
-      "name": "pic9.iqiyipic.com"
-    },
-    {
-      "url": "https://plugins.carsonn.works/",
-      "name": "plugins.carsonn.works"
-    },
-    {
-      "url": "https://qist.wyfc.qzz.io",
-      "name": "qist.wyfc.qzz.io"
     },
     {
       "url": "https://qist.wyfc.qzz.io/fty.json",
@@ -2521,10 +1081,6 @@
       "name": "raw.giteeusercontent.com"
     },
     {
-      "url": "https://raw.giteeusercontent.com/ph7368/ok/raw/master/%E5%8D%8A%E7%B3%96%E4%BB%99%E4%BA%BA.json",
-      "name": "半糖仙人.json"
-    },
-    {
       "url": "https://raw.githubusercontent.com",
       "name": "raw.githubusercontent.com"
     },
@@ -2533,16 +1089,8 @@
       "name": "index.js.md5"
     },
     {
-      "url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/douer/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
       "url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5",
       "name": "index.js.md5"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/in…",
-      "name": "raw.githubusercontent.com"
     },
     {
       "url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.js.md5",
@@ -2605,10 +1153,6 @@
       "name": "dhanytv-ott.m3u"
     },
     {
-      "url": "https://raw.githubusercontent.com/dhicoc/miraplay-mega/main/dist/index.js.md5",
-      "name": "index.js.md5"
-    },
-    {
       "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
       "name": "0.json"
     },
@@ -2623,18 +1167,6 @@
     {
       "url": "https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5",
       "name": "index.js.md5"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5是支…",
-      "name": "raw.githubusercontent.com"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5是支持夸克免登的",
-      "name": "raw.githubusercontent.com"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/fiihxrt/cat/refs/he…",
-      "name": "raw.githubusercontent.com"
     },
     {
       "url": "https://raw.githubusercontent.com/franksun1211/TVBOX/main/FZL.json",
@@ -2665,16 +1197,8 @@
       "name": "index.js.md5"
     },
     {
-      "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json（195",
-      "name": "raw.githubusercontent.com"
-    },
-    {
       "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/index.js.md5",
       "name": "index.js.md5"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/index.js.md5这个源大概2-3秒",
-      "name": "raw.githubusercontent.com"
     },
     {
       "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/wulii.json",
@@ -2749,10 +1273,6 @@
       "name": "xinyue4capyplayer-general.json"
     },
     {
-      "url": "https://raw.githubusercontent.com/zxxlxj/rex-…",
-      "name": "raw.githubusercontent.com"
-    },
-    {
       "url": "https://raw.liucn.cc",
       "name": "raw.liucn.cc"
     },
@@ -2777,18 +1297,6 @@
       "name": "s1.vika.cn"
     },
     {
-      "url": "https://status.vyxh.top",
-      "name": "status.vyxh.top"
-    },
-    {
-      "url": "https://status.vyxh.top/tv.json",
-      "name": "tv.json"
-    },
-    {
-      "url": "https://streambridge-studio-markers.vercel.app/badges-noframe.json无法访问",
-      "name": "streambridge-studio-markers.vercel.app"
-    },
-    {
       "url": "https://su.ayang.nyc.mn",
       "name": "su.ayang.nyc.mn"
     },
@@ -2797,32 +1305,8 @@
       "name": "index.js.md5"
     },
     {
-      "url": "https://sub.lytvs.top",
-      "name": "sub.lytvs.top"
-    },
-    {
-      "url": "https://sub.lytvs.top/get?token=***",
-      "name": "sub.lytvs.top"
-    },
-    {
-      "url": "https://sub.lytvs.top/get?token=***&client=ios",
-      "name": "sub.lytvs.top"
-    },
-    {
-      "url": "https://sub.ottiptv.cc",
-      "name": "sub.ottiptv.cc"
-    },
-    {
       "url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "name": "huyayqk.m3u"
-    },
-    {
-      "url": "https://szyyds.cn",
-      "name": "szyyds.cn"
-    },
-    {
-      "url": "https://szyyds.cn/tv/x.json",
-      "name": "x.json"
     },
     {
       "url": "https://t.me",
@@ -2905,22 +1389,6 @@
       "name": "testflight.apple.com"
     },
     {
-      "url": "https://tfapp.cn/subscriptions/dianshijia.m3u在手机端m3uhub上确认可用",
-      "name": "tfapp.cn"
-    },
-    {
-      "url": "https://tgbot-sub.sharewithyou.dpdns.org/sub?token=***",
-      "name": "tgbot-sub.sharewithyou.dpdns.org"
-    },
-    {
-      "url": "https://tv.111226.xyz/aptv/qqmusic/tg@​tgzby.m3u",
-      "name": "tg@​tgzby.m3u"
-    },
-    {
-      "url": "https://tv.111226.xyz/aptv/ysplive/tg@​tgzby.m3u",
-      "name": "tg@​tgzby.m3u"
-    },
-    {
       "url": "https://tv.203511.xyz",
       "name": "tv.203511.xyz"
     },
@@ -2937,10 +1405,6 @@
       "name": "tv.garysclub.us.ci"
     },
     {
-      "url": "https://tv.jlbk.de5.net/https://9280.kstore.vip/newwex.json",
-      "name": "newwex.json"
-    },
-    {
       "url": "https://tv.seekvpn.online",
       "name": "tv.seekvpn.online"
     },
@@ -2955,10 +1419,6 @@
     {
       "url": "https://tvbox-public.gaoops.top/",
       "name": "tvbox-public.gaoops.top"
-    },
-    {
-      "url": "https://tvbox.ctrlkim.us.ci:8443",
-      "name": "tvbox.ctrlkim.us.ci"
     },
     {
       "url": "https://tvbox.do-u.de5.net",
@@ -3013,24 +1473,12 @@
       "name": "vpic-cover.puui.qpic.cn"
     },
     {
-      "url": "https://vpic-cover.puui.qpic.cn/h4102smu4q2/h4102smu4q2_1794829312_hz.jpg/496?imageMogr2/thumbnail/252x,,,,2026-12-16T19:44:59+08:00",
-      "name": "vpic-cover.puui.qpic.cn"
-    },
-    {
-      "url": "https://w.junce.dpdns.org",
-      "name": "w.junce.dpdns.org"
-    },
-    {
       "url": "https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
       "name": "iptv.m3u"
     },
     {
       "url": "https://woyou.pro/p18",
       "name": "woyou.pro"
-    },
-    {
-      "url": "https://www.252035.xyz",
-      "name": "www.252035.xyz"
     },
     {
       "url": "https://www.252035.xyz/xs/tvbox/api.json",
@@ -3133,24 +1581,8 @@
       "name": "dm.json"
     },
     {
-      "url": "https://wxnlq520.ccwu.cc",
-      "name": "wxnlq520.ccwu.cc"
-    },
-    {
-      "url": "https://x/",
-      "name": "x"
-    },
-    {
-      "url": "https://xiaosage.361123.xyz",
-      "name": "xiaosage.361123.xyz"
-    },
-    {
       "url": "https://xiaosage.361123.xyz/index.js.md5",
       "name": "index.js.md5"
-    },
-    {
-      "url": "https://xn--8owq8u.com/tv",
-      "name": "xn--8owq8u.com"
     },
     {
       "url": "https://xn--cnq85d.52011.top",
@@ -3161,18 +1593,6 @@
       "name": "xn--i8sz35d1yr.top"
     },
     {
-      "url": "https://xtbecdiken76214.duckdns.org",
-      "name": "xtbecdiken76214.duckdns.org"
-    },
-    {
-      "url": "https://xy.lucky-boy.cn:9889",
-      "name": "xy.lucky-boy.cn"
-    },
-    {
-      "url": "https://xy.lucky-boy.cn:9889/tvbox/my_ext_jar.json",
-      "name": "my_ext_jar.json"
-    },
-    {
       "url": "https://yang-1989.eu.org",
       "name": "yang-1989.eu.org"
     },
@@ -3181,16 +1601,8 @@
       "name": "Gather.json"
     },
     {
-      "url": "https://yc.wya6.cn/wykj.php",
-      "name": "wykj.php"
-    },
-    {
       "url": "https://yingxia-sources.getmegaportal.com",
       "name": "yingxia-sources.getmegaportal.com"
-    },
-    {
-      "url": "https://yingxia-tmdb-donkechen03s-projects.vercel.app",
-      "name": "yingxia-tmdb-donkechen03s-projects.vercel.app"
     },
     {
       "url": "https://yingxia.getmegaportal.com",
@@ -3217,22 +1629,6 @@
       "name": "altstore.json"
     },
     {
-      "url": "https://ys.banye.tech:17777",
-      "name": "ys.banye.tech"
-    },
-    {
-      "url": "https://ysp.lucky-boy.cn:9888",
-      "name": "ysp.lucky-boy.cn"
-    },
-    {
-      "url": "https://ysp.lucky-boy.cn:9888/all.m3u",
-      "name": "all.m3u"
-    },
-    {
-      "url": "https://ytzl1258.github.io",
-      "name": "ytzl1258.github.io"
-    },
-    {
       "url": "https://yxext.netlify.app/",
       "name": "yxext.netlify.app"
     },
@@ -3243,10 +1639,6 @@
     {
       "url": "https://zdgxy888.top",
       "name": "zdgxy888.top"
-    },
-    {
-      "url": "https://zdgxy888.top/tvbox.json",
-      "name": "tvbox.json"
     },
     {
       "url": "https://zhongyuan689.github.io/0816iptv/pz.json",
@@ -3267,14 +1659,6 @@
     {
       "url": "https://ztha.top/TVBox/thdjk.json",
       "name": "thdjk.json"
-    },
-    {
-      "url": "https://zthaa.top",
-      "name": "zthaa.top"
-    },
-    {
-      "url": "https://你的域名/TOKEN",
-      "name": "xn--6qqv7i2xdt95b"
     }
   ]
 }
