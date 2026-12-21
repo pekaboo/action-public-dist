@@ -129,14 +129,6 @@
       "name": "影视·单仓｜自用仓库（lhw828 收录）"
     },
     {
-      "url": "http://szyyds.cn",
-      "name": "szyyds.cn"
-    },
-    {
-      "url": "http://szyyds.cn/tv/x.json",
-      "name": "小马线路（2.14） [在线]"
-    },
-    {
       "url": "http://tv.999888123.xyz",
       "name": "牛二(2数字xyz)"
     },
@@ -263,6 +255,10 @@
     {
       "url": "http://我不是.摸鱼儿.top",
       "name": "摸鱼儿主"
+    },
+    {
+      "url": "http://肥猫.net/",
+      "name": "肥猫主"
     },
     {
       "url": "http://肥猫.net/tv",
@@ -1249,6 +1245,10 @@
       "name": "b778fe6b.json"
     },
     {
+      "url": "https://live.my996.de5.net/all.m3u",
+      "name": "all.m3u"
+    },
+    {
       "url": "https://live.zbds.top",
       "name": "live.zbds.top"
     },
@@ -1347,74 +1347,6 @@
     {
       "url": "https://pan.baidu.com/s/1qcJ8DiyhEz1ZN2RgVyjbfw?pwd=5sit",
       "name": "pan.baidu.com"
-    },
-    {
-      "url": "https://pan.quark.cn/s/045fc17ef5ac",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/1070dd2eae05",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/1402094fd9ad",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/26f53eb49a41",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/385dfc6f6c7c",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/45bcc7955ccb",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/45d979c26e42",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/4eac56275952",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/53d1a63da7a1",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/59611cba9985",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/a009ec1248bb",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/ac50e411d051",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/bc1c594b54a5",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/c8565f299d61",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/cbbb8c3f0bbb",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/ee484cad75da",
-      "name": "pan.quark.cn"
-    },
-    {
-      "url": "https://pan.quark.cn/s/fef797ab6687",
-      "name": "pan.quark.cn"
     },
     {
       "url": "https://pan.xunlei.com/s/VP7zZhwczu2J23sd6JDW2uf_A1?pwd=mq59",
@@ -1699,14 +1631,6 @@
     {
       "url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "name": "huyayqk.m3u"
-    },
-    {
-      "url": "https://szyyds.cn",
-      "name": "szyyds.cn"
-    },
-    {
-      "url": "https://szyyds.cn/tv/x.json",
-      "name": "🦓小马网络.CN"
     },
     {
       "url": "https://t.me",
