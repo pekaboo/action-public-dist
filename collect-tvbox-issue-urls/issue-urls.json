@@ -673,6 +673,10 @@
       "name": "yi.json"
     },
     {
+      "url": "https://16151.kstore.space",
+      "name": "16151.kstore.space"
+    },
+    {
       "url": "https://192.168.8.1:6008/disk1_part1/Movies",
       "name": "192.168.8.1"
     },
@@ -1655,6 +1659,14 @@
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mafly.m3u",
       "name": "mafly.m3u"
+    },
+    {
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/flower/latest.js这个洛雪源安卓上是可以播放的",
+      "name": "gh-proxy.org"
+    },
+    {
+      "url": "https://gh-proxy.org/https://raw.gi…",
+      "name": "gh-proxy.org"
     },
     {
       "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
@@ -2921,6 +2933,10 @@
       "name": "tv.cc0cd.cc.cd"
     },
     {
+      "url": "https://tv.garysclub.us.ci",
+      "name": "tv.garysclub.us.ci"
+    },
+    {
       "url": "https://tv.jlbk.de5.net/https://9280.kstore.vip/newwex.json",
       "name": "newwex.json"
     },
@@ -2939,6 +2955,10 @@
     {
       "url": "https://tvbox-public.gaoops.top/",
       "name": "tvbox-public.gaoops.top"
+    },
+    {
+      "url": "https://tvbox.ctrlkim.us.ci:8443",
+      "name": "tvbox.ctrlkim.us.ci"
     },
     {
       "url": "https://tvbox.do-u.de5.net",
